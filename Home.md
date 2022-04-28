@@ -117,7 +117,10 @@
 ### GET v1/firmware/update
 ```
 {
-    "result":"None"
+    "downloadSize": 1048576,
+    "firmwareSize": 30576640,
+    "firmwareURL": "AQdZio",
+    "Status": null
 }
 ```
 
@@ -138,6 +141,11 @@
         "newer":false
     }
 }
+```
+
+### POST v1/firmware/update/chunk (application/octet-stream)
+```
+0-2097152/30576640
 ```
 
 ### GET v1/igmp
