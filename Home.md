@@ -145,7 +145,7 @@
 
 ### POST v1/firmware/update/chunk (application/octet-stream)
 ```
-0-2097152/30576640
+30408704-31625216/30576640
 ```
 
 ### GET v1/igmp
