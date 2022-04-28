@@ -115,12 +115,37 @@
 ```
 
 ### GET v1/firmware/update
+Not in progress:
 ```
 {
-    "downloadSize": 1048576,
-    "firmwareSize": 30576640,
-    "firmwareURL": "AQdZio",
-    "Status": null
+    "result":"None"
+}
+```
+
+In progress:
+```
+{
+    "result":{
+        "downloadSize": 1048576,
+        "firmwareSize": 30576640,
+        "firmwareURL": "AQdZio",
+        "Status": null
+    }
+}
+```
+
+Completed but failed due to downgrade:
+```
+{
+    "result":{
+        "downloadSize": 30576640,
+        "firmwareSize": 30576640,
+        "firmwareURL": "AQdZio",
+        "Status": {
+            "error_code": 400,
+            "error_message": "update version less than minimum version"
+        }
+    }
 }
 ```
 
